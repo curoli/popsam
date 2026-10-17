@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
 
 - Updated compatible dependencies in `Cargo.lock`, including security fixes.
 - Updated PyO3 from 0.23.5 to 0.30.1 and explicitly enabled input-object extraction.
