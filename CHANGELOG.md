@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+- Updated compatible dependencies in `Cargo.lock`, including security fixes.
+- Updated PyO3 from 0.23.5 to 0.30.1 and explicitly enabled input-object extraction.
+- Added Python binding tests for election results, reusable inputs, and error handling.
+- Remaining dependency advisories: `zip 7.4.0` (RUSTSEC-2026-0367, RUSTSEC-2026-0368, RUSTSEC-2026-0369) via Candle, and unmaintained `paste 1.0.15` (RUSTSEC-2024-0436) via Candle/GEMM and Tokenizers. These require separate dependency migrations.
+
+### ZIP advisory assessment (2026-10-17)
+
+The three ZIP advisories concern filesystem extraction, including Unix permission bits and symbolic links. The current popsam model loader reads JSON configuration, a JSON tokenizer, and Safetensors weights; it does not call the affected `ZipArchive::extract()` or `ZipStreamReader::extract()` APIs. Based on this code-path review, these advisories are not currently reachable through popsam's embedding loader.
+
+Keep the advisories visible without audit exemptions. Reassess before adding archive extraction, PyTorch/pickle or NPZ loading, or changing the model loader. Track upstream Candle support for ZIP >= 9.0.0, where these advisories are reported fixed; Candle 0.11.0 still requires ZIP ^8.6.0 and does not resolve them. No Candle fork is planned for the current unused extraction paths.
+
+References: [RUSTSEC-2026-0367](https://osv.dev/vulnerability/RUSTSEC-2026-0367), [RUSTSEC-2026-0368](https://osv.dev/vulnerability/RUSTSEC-2026-0368), [RUSTSEC-2026-0369](https://osv.dev/vulnerability/RUSTSEC-2026-0369).
+
 ## 0.1.1
 
 - Added `candidate_best_results` to `ElectionResult` for Rust, CLI JSON output, and Python bindings.

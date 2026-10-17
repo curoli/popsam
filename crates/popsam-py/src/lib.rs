@@ -251,7 +251,7 @@ fn embedded_text_to_py(py: Python<'_>, item: EmbeddedText) -> PyResult<Py<PyDict
     Ok(dict.unbind())
 }
 
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone)]
 struct PyEmbeddedTextInput {
     #[pyo3(get, set)]
@@ -262,7 +262,7 @@ struct PyEmbeddedTextInput {
     embedding: Vec<f32>,
 }
 
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone)]
 struct PyInputRecord {
     #[pyo3(get, set)]
