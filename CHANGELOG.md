@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Security: update the three Candle crates together to 0.11.1, removing the vulnerable `zip 7.4.0` dependency in favor of `zip 9.10.1` (including the fix for [GHSA-m665-v7pm-7grj](https://github.com/advisories/GHSA-m665-v7pm-7grj)).
+- Retain the `cookie 0.18.4` security update. No application API changes.
+
 ## 0.1.2
 
 - Updated compatible dependencies in `Cargo.lock`, including security fixes.
