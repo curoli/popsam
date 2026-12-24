@@ -3,6 +3,7 @@
 ## 0.1.4
 
 - Update Tokenizers to 0.23.2 and eliminate the duplicate 0.22.2 dependency.
+- Update the yanked Pin Project Lite dependency to 0.2.19, which fixes macro parsing soundness bugs.
 - Preserve the Candle/ZIP security fixes from 0.1.3 in the Rust and Python release artifacts.
 - Include the existing MIT license text with the CLI and Python distributions.
 - No application API changes.
