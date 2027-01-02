@@ -1,0 +1,39 @@
+{
+  "all_ranked_ids": ["c00", "c10", "c06", "c02", "c03", "c04", "c01", "c09", "c08", "c11", "c07", "c05"],
+  "candidate_best_results": [
+    {"active_candidates": 1, "first_votes": 12, "full_round_index": 6, "id": "c00", "rank": 1, "second_votes": 0, "third_votes": 0},
+    {"active_candidates": 2, "first_votes": 6, "full_round_index": 5, "id": "c10", "rank": 2, "second_votes": 6, "third_votes": 0},
+    {"active_candidates": 4, "first_votes": 4, "full_round_index": 3, "id": "c06", "rank": 1, "second_votes": 4, "third_votes": 2},
+    {"active_candidates": 6, "first_votes": 2, "full_round_index": 2, "id": "c02", "rank": 3, "second_votes": 1, "third_votes": 2},
+    {"active_candidates": 6, "first_votes": 1, "full_round_index": 2, "id": "c03", "rank": 5, "second_votes": 4, "third_votes": 4},
+    {"active_candidates": 12, "first_votes": 2, "full_round_index": 1, "id": "c04", "rank": 2, "second_votes": 1, "third_votes": 1},
+    {"active_candidates": 12, "first_votes": 1, "full_round_index": 1, "id": "c01", "rank": 7, "second_votes": 1, "third_votes": 2},
+    {"active_candidates": 12, "first_votes": 1, "full_round_index": 1, "id": "c09", "rank": 8, "second_votes": 1, "third_votes": 1},
+    {"active_candidates": 12, "first_votes": 0, "full_round_index": 1, "id": "c08", "rank": 9, "second_votes": 2, "third_votes": 2},
+    {"active_candidates": 12, "first_votes": 0, "full_round_index": 1, "id": "c11", "rank": 10, "second_votes": 1, "third_votes": 1},
+    {"active_candidates": 12, "first_votes": 0, "full_round_index": 1, "id": "c07", "rank": 11, "second_votes": 0, "third_votes": 1},
+    {"active_candidates": 12, "first_votes": 0, "full_round_index": 1, "id": "c05", "rank": 12, "second_votes": 0, "third_votes": 0}
+  ],
+  "embeddings": [
+    {"embedding": [1.0, 0.0], "id": "c00", "text": "synthetic 0"},
+    {"embedding": [1.0, 0.0], "id": "c01", "text": "synthetic 1"},
+    {"embedding": [1.0, 0.0], "id": "c02", "text": "synthetic 2"},
+    {"embedding": [1.0, 0.0], "id": "c03", "text": "synthetic 3"},
+    {"embedding": [1.0, 0.0], "id": "c04", "text": "synthetic 4"},
+    {"embedding": [1.0, 0.0], "id": "c05", "text": "synthetic 5"},
+    {"embedding": [1.0, 0.0], "id": "c06", "text": "synthetic 6"},
+    {"embedding": [1.0, 0.0], "id": "c07", "text": "synthetic 7"},
+    {"embedding": [1.0, 0.0], "id": "c08", "text": "synthetic 8"},
+    {"embedding": [1.0, 0.0], "id": "c09", "text": "synthetic 9"},
+    {"embedding": [1.0, 0.0], "id": "c10", "text": "synthetic 10"},
+    {"embedding": [1.0, 0.0], "id": "c11", "text": "synthetic 11"}
+  ],
+  "representative_ids": ["c00", "c02", "c06", "c10"],
+  "rounds": [
+    {"active_candidates": 4, "eliminated_candidate_ids": ["c02"], "round_index": 1, "votes": [{"first_votes": 4, "id": "c06", "second_votes": 4, "third_votes": 2}, {"first_votes": 4, "id": "c00", "second_votes": 2, "third_votes": 3}, {"first_votes": 3, "id": "c10", "second_votes": 3, "third_votes": 1}, {"first_votes": 1, "id": "c02", "second_votes": 3, "third_votes": 6}]},
+    {"active_candidates": 3, "eliminated_candidate_ids": ["c06"], "round_index": 2, "votes": [{"first_votes": 7, "id": "c00", "second_votes": 0, "third_votes": 5}, {"first_votes": 4, "id": "c10", "second_votes": 2, "third_votes": 6}, {"first_votes": 1, "id": "c06", "second_votes": 10, "third_votes": 1}]},
+    {"active_candidates": 2, "eliminated_candidate_ids": ["c10"], "round_index": 3, "votes": [{"first_votes": 6, "id": "c00", "second_votes": 6, "third_votes": 0}, {"first_votes": 6, "id": "c10", "second_votes": 6, "third_votes": 0}]},
+    {"active_candidates": 1, "eliminated_candidate_ids": [], "round_index": 4, "votes": [{"first_votes": 12, "id": "c00", "second_votes": 0, "third_votes": 0}]}
+  ],
+  "winner_id": "c00"
+}
