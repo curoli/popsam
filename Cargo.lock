@@ -1607,7 +1607,7 @@ dependencies = [
  "candle-transformers",
  "csv",
  "hf-hub",
- "rand 0.9.5",
+ "rand 0.10.3",
  "rand_chacha",
  "reqwest",
  "serde",
